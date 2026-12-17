@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>BGMS Network — Anarchy</title>
+  <meta name="description" content="BGMS Network — анархия на Minecraft 1.21.11. PvP, BloodCargo и свободный мир.">
+  <meta name="theme-color" content="#0b0c12">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='30' fill='%230b0c12'/%3E%3Cpath d='M24 90V38h17l23 28V38h16v52H63L40 62v28z' fill='%23ff8a00'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Pixelify+Sans:wght@500;600;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style-v2.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar" id="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="BGMS Network">
+        <span class="brand-mark">B</span><span><b>BGMS</b><em>NETWORK</em></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#play">Играть</a><a href="#news">Новости</a><a href="#servers">Сервера</a><a href="#features">Возможности</a><a href="about.html">Лор BGMS</a><a href="#start">Как начать</a>
+      </nav>
+      <div class="top-actions"><a class="mini-btn pixel-btn pixel-btn-small" href="#play">Играть бесплатно</a><a class="mini-btn pixel-btn pixel-btn-small pixel-download" href="https://github.com/BGMSNetwork/BGMS.Network/releases/latest/download/BGMSNetworkSetup.exe">Скачать</a><a class="mini-btn" href="#donate">Поддержать</a><button class="burger" id="burger" aria-label="Меню"><i></i><i></i><i></i></button></div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="play">
+      <div class="hero-grid"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse"></span> Minecraft 1.21.11 · BGMS Network</div>
+          <h1>Играй как<br><span>хочешь.</span></h1>
+          <p>BGMS — свободный survival без лишних рамок. Строй базу, добывай ресурсы, сражайся и отправляйся за редким лутом.</p>
+          <div class="hero-buttons minecraft-actions">
+            <button class="button primary pixel-btn" id="copyIp"><span>ИГРАТЬ</span><small>play.bgms-network.ru</small></button>
+            <a class="button download-btn pixel-btn" href="https://github.com/BGMSNetwork/BGMS.Network/releases/latest/download/BGMSNetworkSetup.exe"><span>СКАЧАТЬ</span><small>BGMS Network Launcher</small></a>
+          </div>
+          <div class="hero-secondary-actions"><a href="#servers">Серверы <b>→</b></a><a href="about.html">История BGMS <b>→</b></a></div>
+          <div class="hero-meta"><span><i class="dot live"></i><b id="heroOnline">Проверяем...</b> игроков онлайн</span><span>●</span><span>Java Edition</span><span>●</span><span>1.21.11</span></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-glow"></div><div class="cube cube-1"></div><div class="cube cube-2"></div><div class="cube cube-3"></div>
+          <div class="art-panel"><div class="panel-top"><span>BGMS // ANARCHY</span><b>LIVE</b></div><div class="panel-title">BLOOD<br><strong>CARGO</strong></div><div class="panel-lines"><span></span><span></span><span></span></div><div class="panel-footer">RISK / REWARD / FREEDOM</div></div>
+        </div>
+      </div>
+      <div class="hero-bottom"><div class="wrap stats"><div><strong id="statOnline">—</strong><span>игроков сейчас</span></div><div><strong>1.21.11</strong><span>актуальная версия</span></div><div><strong>24/7</strong><span>сервер онлайн</span></div><div><strong>∞</strong><span>свободы действий</span></div></div></div>
+    </section>
+
+    <section class="network-section" id="network">
+      <div class="wrap">
+        <div class="network-panel">
+          <div class="network-head">
+            <div>
+              <span class="pixel-label"><i></i> СЕЙЧАС В ИГРЕ</span>
+              <div class="network-total"><strong id="networkOnline">—</strong><span>ИГРОКОВ</span></div>
+            </div>
+            <div class="network-records">
+              <div><span>РЕКОРД СЕГОДНЯ</span><b id="recordToday">—</b></div>
+              <div><span>ЗА ВСЁ ВРЕМЯ</span><b id="recordAll">—</b></div>
+            </div>
+          </div>
+          <div class="network-divider"></div>
+          <div class="network-servers">
+            <article class="network-server main-server">
+              <div class="network-server-title"><div><h3>BGMS ANARCHY</h3><span>ОСНОВНОЙ СЕРВЕР</span></div><strong id="networkMainPlayers">—</strong></div>
+              <div class="server-progress"><i id="mainProgress"></i></div>
+              <div class="network-server-bottom"><span>1.21.11</span><span>PVP</span><span>BLOODCARGO</span><button class="server-play" id="networkJoin">ИГРАТЬ →</button></div>
+            </article>
+            <article class="network-server"><div class="network-server-title"><div><h3>BGMS ANARCHY</h3><span>JAVA EDITION</span></div><strong id="networkMiniPlayers">—</strong></div><div class="server-progress"><i id="miniProgress"></i></div><div class="network-server-bottom"><span>24/7</span><span>PVP</span><span>FREE</span></div></article>
+            <article class="network-server network-info-card"><div><span class="pixel-label">СЕРВЕР ОНЛАЙН</span><h3>ИГРАЙ БЕЗ ОГРАНИЧЕНИЙ</h3><p>Свободный survival-мир, кастомные предметы и события.</p></div><a href="about.html">О ЛОРЕ →</a></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="news"><div class="wrap">
+      <div class="section-head"><div><span class="label">Что нового</span><h2>Новости BGMS</h2></div><a href="#" class="all-link">Все новости <b>→</b></a></div>
+      <div class="news-grid">
+        <article class="news-card featured"><div class="news-art cargo"><span>BLOOD<br><b>CARGO</b></span></div><div class="news-body"><span class="date">25 СЕНТЯБРЯ 2026</span><h3>BloodCargo в мире</h3><p>Груз появляется в случайной точке мира. Найди его, переживи защитников и успей забрать редкую добычу.</p><a href="#features">Подробнее →</a></div></article>
+        <article class="news-card"><div class="news-art update"><span>1.21.11</span></div><div class="news-body"><span class="date">ОБНОВЛЕНИЕ</span><h3>Сервер на 1.21.11</h3><p>BGMS работает на Purpur 1.21.11 и готов к обычной ежедневной игре.</p><a href="#start">Как зайти →</a></div></article>
+        <article class="news-card"><div class="news-art survival"><span>ANARCHY</span></div><div class="news-body"><span class="date">BGMS NETWORK</span><h3>Мир без сценария</h3><p>Строй базу, играй с друзьями, торгуйся или уходи исследовать мир один.</p><a href="#servers">Открыть сервер →</a></div></article>
+      </div>
+    </div></section>
+
+    <section class="section lore-teaser"><div class="wrap lore-teaser-box"><div><span class="label">Мир BGMS</span><h2>У каждой базы своя история.</h2><p>Разберись, откуда взялся BloodCargo, что изменило мир и куда может привести твоя игра.</p></div><a class="button ghost pixel-btn" href="about.html"><span>Читать историю</span><small>Мир · события · предметы</small></a></div></section>
+
+    <section class="section compact" id="servers"><div class="wrap">
+      <div class="section-head"><div><span class="label">Серверы</span><h2>Твой сервер</h2></div></div>
+      <div class="server-list">
+        <article class="server-card active"><div class="server-icon">A</div><div class="server-info"><div class="server-name"><h3>BGMS Anarchy</h3><span class="online-pill"><i></i> ONLINE</span></div><p>Свободный survival с PvP, экономикой и BloodCargo.</p><div class="server-tags"><span>1.21.11</span><span>PvP</span><span>BloodCargo</span><span>24/7</span></div></div><div class="server-count"><strong id="serverPlayers">—</strong><span>игроков</span></div><button class="join-server" id="joinServer">Скопировать IP <b>→</b></button></article>
+      </div>
+    </div></section>
+
+    <section class="section dark-section" id="features"><div class="wrap">
+      <div class="section-head"><div><span class="label">Что есть на BGMS</span><h2>Survival без лишнего</h2></div></div>
+      <div class="feature-grid">
+        <article><div class="feature-no">01</div><div class="feature-icon">⚔</div><h3>Риск имеет значение</h3><p>PvP, открытый мир и минимум ограничений. Решения игроков здесь действительно меняют ход игры.</p></article>
+        <article><div class="feature-no">02</div><div class="feature-icon">◆</div><h3>BloodCargo</h3><p>Груз появляется в мире на ограниченное время. Доберись первым, переживи защитников и забери содержимое.</p></article>
+        <article><div class="feature-no">03</div><div class="feature-icon">◈</div><h3>Кастомные предметы</h3><p>Мечи, броня, Grapple и другие механики, которых нет в обычном survival.</p></article>
+        <article><div class="feature-no">04</div><div class="feature-icon">⌁</div><h3>Стабильная основа</h3><p>Purpur 1.21.11 и настройка сервера с упором на стабильную игру.</p></article>
+      </div>
+    </div></section>
+
+    <section class="section start" id="start"><div class="wrap start-box"><div><span class="label">Начать игру</span><h2>Три шага до игры.</h2><p>Запусти Java Edition 1.21.11, добавь адрес сервера и заходи. Всё остальное увидишь уже в игре.</p></div><div class="start-steps"><div><b>01</b><span>Установи Minecraft<br><small>Java Edition 1.21.11</small></span></div><div><b>02</b><span>Добавь сервер<br><small>play.bgms-network.ru</small></span></div><div><b>03</b><span>Заходи на сервер<br><small>и начинай историю</small></span></div></div></div></section>
+
+    <section class="section support" id="donate"><div class="wrap support-box"><div><span class="label">Поддержка</span><h2>Поддержи BGMS.</h2><p>Поддержка идёт на сервер, инфраструктуру и новые события.</p></div><a class="button primary" href="https://t.me/bgms_network" target="_blank" rel="noopener">Telegram <b>↗</b></a></div></section>
+  </main>
+
+  <footer><div class="wrap footer-inner"><a class="brand" href="#top"><span class="brand-mark">B</span><span><b>BGMS</b><em>NETWORK</em></span></a><div class="footer-links"><a href="#rules">Правила</a><a href="#features">Возможности</a><a href="#start">Как начать</a><a href="about.html">О BGMS</a></div><div class="copyright">© 2026 BGMS Network</div></div></footer>
+  <div class="toast" id="toast">IP скопирован</div>
+  <script src="js/main.js"></script>
+</body>
+</html>
