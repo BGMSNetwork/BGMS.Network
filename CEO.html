@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#100914"><title>Основатели — ЧистоМобиль</title><meta name="description" content="Пять основателей ЧистоМобиль — детейлинг-студии в Ростове-на-Дону."><link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&family=Russo+One&display=swap" rel="stylesheet">
+<style>
+:root{--acid:#d9ff35;--pink:#ff4da6;--violet:#8d58ff;--ink:#100914;--white:#f8f5fa}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--white);font-family:Manrope,Arial,sans-serif;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:8;opacity:.09;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E")}
+.top{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,5vw,76px);border-bottom:1px solid #ffffff1c;background:#100914e8;backdrop-filter:blur(18px);position:relative;z-index:10}.brand{font:22px 'Russo One';color:#fff;text-decoration:none}.brand span{color:var(--acid)}.back{color:#fff;text-decoration:none;font-size:10px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;border:1px solid #ffffff35;border-radius:99px;padding:12px 17px;transition:.25s}.back:hover{border-color:var(--acid);color:var(--acid);box-shadow:0 0 25px #d9ff3533}
+.hero{min-height:62vh;position:relative;display:flex;align-items:flex-end;padding:clamp(35px,7vw,100px);isolation:isolate;overflow:hidden;background:linear-gradient(90deg,#100914 0%,#100914a8 46%,#10091455 100%),url('images/vice-city-hero.webp') center 48%/cover}.hero:after{content:"";position:absolute;inset:18px;border:1px solid #ffffff27;pointer-events:none}.hero-copy{max-width:780px;position:relative;z-index:2;animation:rise 1s both}.eyebrow{font-size:10px;letter-spacing:.3em;color:var(--acid);font-weight:900}.hero h1{font:clamp(58px,11vw,150px)/.86 'Russo One';letter-spacing:-.055em;margin:22px 0;text-shadow:0 8px 50px #0009}.hero h1 span{color:var(--acid);text-shadow:0 0 34px #d9ff3540}.intro{max-width:560px;color:#ffffffbd;line-height:1.8;font-size:14px}.crew-tag{display:inline-flex;margin-top:20px;border:1px solid #ffffff55;border-radius:99px;padding:11px 16px;color:#fff;font-size:9px;letter-spacing:.2em;font-weight:900}
+.crew{padding:70px clamp(18px,5vw,76px) 100px;background:radial-gradient(ellipse at 80% 15%,#8d58ff18,transparent 42%),#100914}.crew-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:30px}.crew-head h2{font:clamp(34px,5vw,66px)/.94 'Russo One';margin:12px 0 0}.crew-head p{max-width:380px;color:#ffffff82;font-size:12px;line-height:1.8}.members{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}.member{min-width:0;border:1px solid #ffffff24;border-radius:16px;overflow:hidden;background:linear-gradient(145deg,#ffffff0d,#ffffff03);position:relative;transition:transform .4s,border-color .4s,box-shadow .4s}.member:hover{transform:translateY(-9px);border-color:#d9ff3580;box-shadow:0 25px 55px #0008,0 0 28px #d9ff3512}.portrait{height:clamp(230px,31vw,410px);overflow:hidden;background:#17121b;position:relative}.portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 25%;transition:transform .8s;filter:none}.member:hover .portrait img{transform:scale(1.035)}.portrait:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#100914e8);pointer-events:none}.member:before{content:"";position:absolute;inset:8px 8px auto auto;width:24px;height:24px;border-top:1px solid var(--acid);border-right:1px solid var(--acid);z-index:2;opacity:.8}.member:after{content:"";position:absolute;inset:auto auto 8px 8px;width:24px;height:24px;border-bottom:1px solid var(--pink);border-left:1px solid var(--pink);z-index:2;opacity:.8}.member-meta{padding:17px 16px 20px}.member-meta small{color:var(--acid);font-size:9px;font-weight:900;letter-spacing:.18em}.member-meta b{display:block;margin-top:13px;color:#ffffffa8;font-size:11px;letter-spacing:.13em}.signature-line{height:1px;background:linear-gradient(90deg,var(--acid),var(--pink),transparent);margin-top:16px;opacity:.65}.note{color:#ffffff66;font-size:11px;line-height:1.7;margin-top:22px}.footer{padding:24px clamp(20px,6vw,90px);border-top:1px solid #ffffff18;display:flex;justify-content:space-between;gap:15px;color:#ffffff65;font-size:10px;letter-spacing:.12em}
+
+.group-shot{position:relative;width:min(100%,1500px);margin:0 auto;border:1px solid #ffffff2b;border-radius:18px;overflow:hidden;box-shadow:0 30px 90px #0009,0 0 45px #d9ff3510;background:#09070d}
+.group-shot>img{display:block;width:100%;height:auto}
+.group-instruction{display:flex;justify-content:space-between;gap:20px;align-items:center;margin:0 auto 22px;max-width:1500px;color:#ffffff8a;font-size:11px;letter-spacing:.08em}
+.group-instruction b{color:var(--acid);font-size:10px;letter-spacing:.16em}
+@media(max-width:700px){.group-instruction{display:block;line-height:1.8}.group-shot{border-radius:10px}}
+
+
+@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}@media(max-width:1050px){.members{grid-template-columns:repeat(3,minmax(0,1fr))}.portrait{height:340px}}@media(max-width:700px){.top{height:66px}.brand{font-size:18px}.hero{min-height:58vh;padding:35px 24px 55px;background-position:58% center}.hero h1{font-size:clamp(56px,15vw,90px)}.crew{padding:55px 16px 70px}.crew-head{display:block}.crew-head p{margin-top:16px}.members{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.portrait{height:260px}.member:last-child{grid-column:1/-1}.member:last-child .portrait{height:360px}.footer{flex-direction:column}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.name-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:22px auto 0;width:min(100%,1500px)}
+.name-strip>div{border:1px solid #ffffff22;border-radius:12px;padding:14px 12px;background:linear-gradient(145deg,#ffffff0c,#ffffff03);text-align:center;transition:border-color .3s,transform .3s}
+.name-strip>div:hover{border-color:#d9ff3580;transform:translateY(-3px)}
+.name-strip small{display:block;color:var(--acid);font-size:9px;font-weight:900;letter-spacing:.2em;margin-bottom:8px}
+.name-strip b{font-size:12px;letter-spacing:.06em;font-weight:800}
+@media(max-width:800px){.name-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.name-strip>div:last-child{grid-column:1/-1}}
+@media(max-width:480px){.name-strip{grid-template-columns:1fr}}
+.group-shot img{width:100%;height:auto;display:block}
+</style></head><body>
+<header class="top"><a class="brand" href="index.html">ЧИСТО<span>МОБИЛЬ</span></a><a class="back" href="index.html">← Вернуться на сайт</a></header>
+<main><section class="hero"><div class="hero-copy"><div class="eyebrow">ЧИСТОМОБИЛЬ / Основатели</div><h1>THE<br><span>ОСНОВАТЕЛИ.</span></h1><p class="intro">Пять характеров. Один стиль. Одна команда, которая задаёт собственный стандарт.</p><div class="crew-tag">Ростов-на-Дону · EST. 2026</div></div></section>
+<section class="crew"><div class="crew-head"><div><div class="eyebrow">THE PEOPLE BEHIND THE BRAND</div><h2>КОМАНДА<br>ЧИСТОМОБИЛЬ.</h2></div><p>Одна общая командная фотография.</p></div>
+<div class="group-instruction"><span>CEO</span><b>Основатели</b></div>
+<div class="group-shot"><img decoding="async" src="images/ceo-crew-group.jpg" width="1600" height="900" alt="Команда ЧистоМобиль — пять основателей">
+</div>
+<div class="name-strip">
+  <div><small>01</small><b>Музаев Ахмед</b></div>
+  <div><small>02</small><b>Серчаев Глеб</b></div>
+  <div><small>03</small><b>Воропаев Савва</b></div>
+  <div><small>04</small><b>Коваленко Елисей</b></div>
+  <div><small>05</small><b>Климов Максим</b></div>
+</div>
+<p class="note">Пять основателей. Один бренд. Один стандарт чистоты и блеска.</p></section></main>
+<footer class="footer"><span>© 2026 ЧИСТОМОБИЛЬ / THE CEO</span><span>Ростов-на-Дону · Россия</span></footer>
+</body></html>

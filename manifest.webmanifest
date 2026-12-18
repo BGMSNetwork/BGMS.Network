@@ -1,0 +1,22 @@
+{
+ "name": "ЧистоМобиль — детейлинг в Ростове-на-Дону",
+ "short_name": "ЧистоМобиль",
+ "start_url": "index.html",
+ "display": "standalone",
+ "background_color": "#090812",
+ "theme_color": "#090812",
+ "lang": "ru",
+ "icons": [
+  {
+   "src": "images/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "images/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
